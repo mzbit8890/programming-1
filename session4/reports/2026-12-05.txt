@@ -1,0 +1,17 @@
+=== CAFÉ LAMBDA — DAILY REPORT ===
+09:00 ###   orders=3  items=6  revenue= 20.35 €
+10:00 ##    orders=2  items=3  revenue= 16.42 €
+11:00 ##    orders=2  items=5  revenue= 18.32 €
+12:00 ##    orders=2  items=7  revenue= 23.68 €
+13:00 #     orders=1  items=2  revenue=  6.43 €
+14:00 ##    orders=2  items=3  revenue= 15.70 €
+15:00 ##    orders=2  items=6  revenue= 18.51 € (happy hour)
+16:00 ####  orders=4  items=9  revenue= 32.76 € (happy hour)
+17:00 #     orders=1  items=2  revenue=  5.16 € (happy hour)
+----------------------------------
+Total orders : 19
+Total items  : 43
+Stock left   : E1=9, E2=10, E3=7, T1=10, T2=11, F1=0, F2=2, F3=1, W1=18, W2=11
+Gross revenue: 157.33 €
+Busiest hour : 16:00 (32.76 €)
+==================================
